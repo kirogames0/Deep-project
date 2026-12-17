@@ -1,0 +1,161 @@
+{
+  "model": "Shared-Weight Bidirectional Simple RNN with Cross-Attention and GloVe-Initialised Embeddings",
+  "mean_validation_accuracy": 0.567079207920792,
+  "std_validation_accuracy": 0.008482714958729275,
+  "mean_validation_loss": 0.9291930157752715,
+  "std_validation_loss": 0.0073244263478521665,
+  "number_of_folds": 5,
+  "label_mapping": {
+    "0": "Entailment",
+    "1": "Neutral",
+    "2": "Contradiction"
+  },
+  "glove_file_name": "glove.6B.300d.txt",
+  "glove_dimension": 300,
+  "grid_definition": {
+    "learning_rate": [
+      0.0005,
+      0.0002,
+      0.001
+    ],
+    "dropout": [
+      0.3,
+      0.5
+    ],
+    "hidden_size": [
+      128,
+      256
+    ],
+    "embedding_mode": [
+      "trainable",
+      "gradual"
+    ]
+  },
+  "grid_configurations_planned": 24,
+  "grid_configurations_run": 24,
+  "grid_configurations_skipped": 0,
+  "final_config": {
+    "embedding_type": "glove",
+    "embedding_dim": 300,
+    "glove_dim": 300,
+    "weight_decay": 0.01,
+    "label_smoothing": 0.1,
+    "use_attention": true,
+    "num_layers": 1,
+    "max_length": 64,
+    "batch_size": 32,
+    "epochs": 30,
+    "patience": 5,
+    "learning_rate": 0.0002,
+    "dropout": 0.3,
+    "hidden_size": 256,
+    "embedding_mode": "gradual",
+    "freeze_epochs": 3,
+    "embedding_lr_multiplier": 0.1,
+    "grid_id": "G12"
+  },
+  "finalists_comparison": [
+    {
+      "grid_id": "G12",
+      "config": {
+        "embedding_type": "glove",
+        "embedding_dim": 300,
+        "glove_dim": 300,
+        "weight_decay": 0.01,
+        "label_smoothing": 0.1,
+        "use_attention": true,
+        "num_layers": 1,
+        "max_length": 64,
+        "batch_size": 32,
+        "epochs": 30,
+        "patience": 5,
+        "learning_rate": 0.0002,
+        "dropout": 0.3,
+        "hidden_size": 256,
+        "embedding_mode": "gradual",
+        "freeze_epochs": 3,
+        "embedding_lr_multiplier": 0.1,
+        "grid_id": "G12"
+      },
+      "mean_validation_accuracy": 0.567079207920792,
+      "std_validation_accuracy": 0.008482714958729275,
+      "mean_validation_loss": 0.9291930157752715,
+      "std_validation_loss": 0.0073244263478521665,
+      "fold_accuracies": [
+        0.5726072607260726,
+        0.5672442244224423,
+        0.5561056105610561,
+        0.5618811881188119,
+        0.5775577557755776
+      ]
+    },
+    {
+      "grid_id": "G18",
+      "config": {
+        "embedding_type": "glove",
+        "embedding_dim": 300,
+        "glove_dim": 300,
+        "weight_decay": 0.01,
+        "label_smoothing": 0.1,
+        "use_attention": true,
+        "num_layers": 1,
+        "max_length": 64,
+        "batch_size": 32,
+        "epochs": 30,
+        "patience": 5,
+        "learning_rate": 0.001,
+        "dropout": 0.3,
+        "hidden_size": 128,
+        "embedding_mode": "gradual",
+        "freeze_epochs": 3,
+        "embedding_lr_multiplier": 0.1,
+        "grid_id": "G18"
+      },
+      "mean_validation_accuracy": 0.5617986798679868,
+      "std_validation_accuracy": 0.0033943898400534975,
+      "mean_validation_loss": 0.9258953997797699,
+      "std_validation_loss": 0.007873494090258988,
+      "fold_accuracies": [
+        0.5672442244224423,
+        0.5585808580858086,
+        0.5622937293729373,
+        0.5594059405940595,
+        0.5614686468646864
+      ]
+    },
+    {
+      "grid_id": "G01",
+      "config": {
+        "embedding_type": "glove",
+        "embedding_dim": 300,
+        "glove_dim": 300,
+        "weight_decay": 0.01,
+        "label_smoothing": 0.1,
+        "use_attention": true,
+        "num_layers": 1,
+        "max_length": 64,
+        "batch_size": 32,
+        "epochs": 30,
+        "patience": 5,
+        "learning_rate": 0.0005,
+        "dropout": 0.3,
+        "hidden_size": 128,
+        "embedding_mode": "trainable",
+        "freeze_epochs": 0,
+        "embedding_lr_multiplier": 1.0,
+        "grid_id": "G01"
+      },
+      "mean_validation_accuracy": 0.5604785478547855,
+      "std_validation_accuracy": 0.0064282347131294874,
+      "mean_validation_loss": 0.9344764292436858,
+      "std_validation_loss": 0.006094918517028622,
+      "fold_accuracies": [
+        0.5693069306930693,
+        0.551980198019802,
+        0.5627062706270627,
+        0.5573432343234324,
+        0.5610561056105611
+      ]
+    }
+  ]
+}
